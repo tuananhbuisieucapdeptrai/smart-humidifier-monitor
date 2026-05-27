@@ -4,6 +4,17 @@ HumiControl is a full-stack smart humidifier dashboard built for DTAP Team 3. Th
 
 The core idea is simple: indoor humidity should stay inside a healthy, user-defined range. The system listens to device readings through MQTT, stores the data locally, evaluates automation rules on the backend, sends plug commands back through MQTT, and streams live state changes to the browser.
 
+## Project Demo
+
+Watch the project walkthrough here:
+
+
+https://github.com/user-attachments/assets/ec2dadb4-e911-4757-b8f2-9046db3f467f
+
+
+
+
+
 ## Mission
 
 The mission of this project is to make a small connected device feel understandable and trustworthy for everyday use. Instead of exposing raw sensor messages, HumiControl turns humidity, temperature, device state, timers, and outdoor context into an actionable control surface.
